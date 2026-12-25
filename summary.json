@@ -1,8 +1,8 @@
 {
-    "total_runs": 190,
-    "total_miles": 829.54,
+    "total_runs": 191,
+    "total_miles": 833.55,
     "longest_run": 26.58,
-    "average_pace": "9:28",
+    "average_pace": "9:27",
     "average_heartrate": 140.0,
     "weekly_mileage": [
         {
@@ -376,6 +376,10 @@
         {
             "week_start": "2026-12-14",
             "miles": 6.27
+        },
+        {
+            "week_start": "2026-12-21",
+            "miles": 4.01
         }
     ],
     "monthly_mileage": [
@@ -501,13 +505,13 @@
         },
         {
             "month": "2026-12-01",
-            "miles": 15.3
+            "miles": 19.31
         }
     ],
     "weekly_summary": {
-        "current_week_miles": 6.27,
-        "previous_week_miles": 9.03,
-        "four_week_average_miles": 6.11,
+        "current_week_miles": 4.01,
+        "previous_week_miles": 6.27,
+        "four_week_average_miles": 6.33,
         "highest_mileage_week": {
             "week_start": "2025-08-25",
             "miles": 30.46
@@ -726,9 +730,9 @@
         },
         {
             "month": "2026-12-01",
-            "miles": 15.3,
-            "runs": 3,
-            "average_pace": "9:05",
+            "miles": 19.31,
+            "runs": 4,
+            "average_pace": "8:56",
             "average_heartrate": 132.0
         }
     ]
